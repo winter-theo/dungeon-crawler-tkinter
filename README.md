@@ -8,7 +8,7 @@ Les données du jeu (héros, progression, donjons, monstres) sont stockées dans
 
 ---
 
-Prérequis
+## Prérequis
 
 - Python 3.10 ou plus
 - Connexion Internet (requise pour l’accès à la base de données)
@@ -17,7 +17,7 @@ Prérequis
 
 ---
 
-Structure du projet
+## Structure du projet
 
 - main.py  
   Point d’entrée de l’application.
@@ -42,7 +42,7 @@ Structure du projet
 
 ---
 
-Mise en route
+## Mise en route
 
 1. Vérifier la version de Python :
    python --version  
@@ -59,7 +59,7 @@ Mise en route
 
 ---
 
-Fonctionnalités principales
+## Fonctionnalités principales
 
 - Création d’un héros (Guerrier ou Mage).
 - Hub central affichant les statistiques du héros et la liste des donjons.
@@ -72,7 +72,7 @@ Fonctionnalités principales
 
 ---
 
-Notes
+## Notes
 
 - Un donjon devient indisponible une fois son boss vaincu (champ `completed` dans la table `dungeons`).
 - Chaque monstre accorde de l’expérience et de l’or au héros.
